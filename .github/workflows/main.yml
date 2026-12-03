@@ -370,6 +370,6 @@ jobs:
       - name: upload
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.main.outputs.run_name }}
+          name: firmware-${{ github.run_id }}
           path: ${{ steps.main.outputs.artifact_dir }}
 
